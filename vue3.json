@@ -10,6 +10,15 @@
 				"npm"
 			],
 			"rangeStrategy": "replace"
+		},
+		{
+			"description": "Update lock files with npm 11: npm 12 fails with EALLOWREMOTE on packages with bundleDependencies, like Tailwind CSS 4 (npm/cli#9800). Remove after npm/cli#9819 is released.",
+			"matchManagers": [
+				"npm"
+			],
+			"constraints": {
+				"npm": "^11"
+			}
 		}
 	]
 }
