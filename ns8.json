@@ -7,7 +7,7 @@
     "branchNameStrict": true,
     "vulnerabilityAlerts": {
         "enabled": true,
-        "ignoreDeps": ["vue"]
+        "ignoreDeps": ["vue", "vue-i18n"]
     },
     "rebaseWhen": "automerging",
     "keepUpdatedLabel": "auto-update",
